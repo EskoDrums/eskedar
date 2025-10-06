@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills | Esko Drums</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <link rel="icon" type="image/png" href="esko.jpg">
+
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Eskedar <span>Ejigu</span></h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html" class="active">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Skills Section -->
+  <section class="skills">
+    <h2 class="section-title">My <span>Skills</span></h2>
+    <p class="section-subtitle">
+      I’m constantly learning and improving — blending creativity, logic, and innovation to build efficient solutions.
+    </p>
+
+    <div class="skills-container">
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" alt="Python">
+        <h3>Python</h3>
+        <div class="progress-bar"><span style="width: 90%;"></span></div>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="HTML">
+        <h3>HTML5</h3>
+        <div class="progress-bar"><span style="width: 95%;"></span></div>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" alt="CSS">
+        <h3>CSS3</h3>
+        <div class="progress-bar"><span style="width: 85%;"></span></div>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="JavaScript">
+        <h3>JavaScript</h3>
+        <div class="progress-bar"><span style="width: 70%;"></span></div>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" alt="Telegram Bot">
+        <h3>Telegram Bot API</h3>
+        <div class="progress-bar"><span style="width: 88%;"></span></div>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/4248/4248443.png" alt="Teamwork">
+        <h3>Teamwork & Problem Solving</h3>
+        <div class="progress-bar"><span style="width: 92%;"></span></div>
+      </div>
+    </div>
+
+    <div class="skill-summary">
+      <p>
+        My strongest area is <strong>Python programming</strong> — I use it to develop <strong>Telegram bots</strong>,
+        automate tasks, and handle backend logic.  
+        I also have solid experience in <strong>HTML, CSS, JavaScript</strong> for web development, and I’m always
+        exploring new tools and frameworks to expand my capabilities.
+      </p>
+      <a href="projects.html" class="btn">See My Projects →</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Esko Drums | Designed & Developed by <a href="https://t.me/EskedarEjigu" target="_blank">@EskedarEjigu</a></p>
+  </footer>
+
+  <script>
+    ScrollReveal().reveal('.section-title', { delay: 200, origin: 'top', distance: '40px' });
+    ScrollReveal().reveal('.skills-container .skill-card', { interval: 200, origin: 'bottom', distance: '30px' });
+    ScrollReveal().reveal('.skill-summary', { delay: 800, origin: 'bottom', distance: '40px' });
+  </script>
+</body>
+</html>
